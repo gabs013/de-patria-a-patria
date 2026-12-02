@@ -25,7 +25,7 @@ Implementé diseño responsivo y grid layout para adaptar la interfaz a distinto
 ## 🚀 Despliegue del Proyecto
 
 Puedes ver el proyecto en línea a través de GitHub Pages:
-📁 [Mi proyecto en GitHub Pages](https://gabs013.github.io/web_project_homeland/)
+📁 [Mi proyecto en GitHub Pages](https://gabs013.github.io/de-patria-a-patria/)
 
 ## Autora
 
