@@ -1,21 +1,32 @@
-# Tripleten web_project_homeland 👩‍💻💻✨
+# De patria a patria 👩‍💻💻✨
 
 # README - Explorando Ciudades Natales ✈️🌎
 
-¡Bienvenidos a nuestro proyecto "De patria a patria"! En este espacio exploraremos las ciudades de origen de algunos de nuestros talentos de Tripleten. ✨
+¡Bienvenidos al proyecto "De patria a patria"! En este espacio exploraremos las ciudades de origen de algunos de nuestros talentos de Tripleten. ✨
+
+## Vista previa
+
+![Vista previa de la información de Zacatecas](./images/readme-captura-zacatecas.png)
 
 ## 📋 **Descripción del proyecto**
 
-Esta página web es un proyecto que invita a recorrer las ciudades natales de algunos trabajadores de TripleTen, destacando la riqueza cultural de este equipo único. Así mismo, brinda la oportunidad para que una estudiante de Tripleten comparta la riqueza de su ciudad de origen. A través de este sitio, los usuarios podrán descubrir diferentes lugares, costumbres y tradiciones que forman parte de la identidad de cada colaborador. 🏙️✨
+Colaboré en el desarrollo de este sitio web responsivo para presentar las ciudades de origen de integrantes del equipo de TripleTen y compartir aspectos de su cultura.
 
-## 🛠️ **Tecnologías y Técnicas Utilizadas**
+Implementé diseño responsivo y grid layout para adaptar la interfaz a distintos tamaños de pantalla, y organicé los estilos con la metodología BEM para facilitar su escalabilidad y mantenimiento.🏙️✨
 
-Para el desarrollo del proyecto se usaron las siguientes herramientas y técnicas:
+## 🛠️ **Tecnologías y Herramientas**
 
 - **HTML5**: Para la estructura semántica del sitio.
-- **CSS3**: Incluyendo el uso de **Flexbox** **Diseño Responsivo**
+- **CSS3**: Para los estilos y el diseño responsivo.
+- **CSS, Grid y Flexbox**: Para organizar el contenido.
+- **Metodología BEM**: Para nombrar y organizar las clases.
+- **Figma**: Como referencia para el diseño.
 
 ## 🚀 Despliegue del Proyecto
 
 Puedes ver el proyecto en línea a través de GitHub Pages:
 📁 [Mi proyecto en GitHub Pages](https://gabs013.github.io/web_project_homeland/)
+
+## Autora
+
+Gabriela Arroyo
